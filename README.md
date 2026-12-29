@@ -144,3 +144,5 @@ In development (`NODE_ENV=development`), setting `CREDENTIAL_INTEGRATION_MODE=de
 - **Backend API & Security (`backend/src/controllers`, `routes`, `middleware`)**: REST endpoints, RBAC, CSRF, validation.
 - **Database Layer (`database/`, `backend/src/repositories`)**: PostgreSQL schema, migrations, parameterized queries, transactions.
 - **Blockchain & Verification (`backend/src/services/blockchain`, `verification`, `credentials`)**: BCovrin/IDS adapter, SHA-256 canonicalization, PDF export, failure logging.
+#   2 3 B - C S M - I D S - 6  
+ 
